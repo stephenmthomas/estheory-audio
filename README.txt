@@ -1,0 +1,5 @@
+ESTHEORY AUDIO LABS / STATIC STOREFRONT v001
+Open index.html in a browser. No build tools or external dependencies.
+Edit assets/site.css for global appearance; individual HTML files for content; assets/site.js for cart, filters and calculators. Prices are duplicated in HTML and the JS catalog: update both together. Navigation and footer are repeated in every page; use project-wide replace for global markup changes.
+The supplied WebP logos are preserved. SVG plugin artwork is illustrative, not real screenshots. Replace assets/<product>.svg and update alt text as needed.
+All prices and compatibility descriptions are draft. No actual binaries, payment gateway, licensing system, account service, email service or checkout backend are included. The cart uses localStorage; file:// storage behavior varies by browser. For reliable cross-page cart persistence use a static HTTP host. Before launch configure real product files, payment provider, secure delivery/licensing, policies, support and newsletter services. Do not collect live customer data using the demo forms.
